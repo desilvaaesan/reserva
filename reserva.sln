@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "reserva", "reserva.csproj", "{9CAF9A2C-4F27-42FA-9F9C-9A3D120B25D3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9CAF9A2C-4F27-42FA-9F9C-9A3D120B25D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9CAF9A2C-4F27-42FA-9F9C-9A3D120B25D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9CAF9A2C-4F27-42FA-9F9C-9A3D120B25D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9CAF9A2C-4F27-42FA-9F9C-9A3D120B25D3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F3DEC5A9-F211-4AF7-8018-88E34BD8C974}
+	EndGlobalSection
+EndGlobal
